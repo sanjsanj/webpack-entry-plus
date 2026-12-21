@@ -34,7 +34,7 @@
     "jest": "^29.7.0"
   },
   "dependencies": {
-    "glob": "^7.1.2"
+    "glob": "^14.0.6"
   },
   "jest": {
     "coverageDirectory": "./coverage/",
